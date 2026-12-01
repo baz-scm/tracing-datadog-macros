@@ -47,7 +47,7 @@ jobs:
       - uses: actions-rust-lang/setup-rust-toolchain@v2
         with:
           toolchain: stable
-      - uses: taiki-e/install-action@v2.88.0
+      - uses: taiki-e/install-action@v2.90.11
         with:
           tool: cargo-msrv
       - name: Check MSRV
